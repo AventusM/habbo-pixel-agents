@@ -143,13 +143,13 @@
     "@types/vscode": "^1.109.0",
     "@types/ws": "^8.18.1",
     "esbuild": "^0.27.3",
-    "eslint": "^10.11.0",
+    "eslint": "^10.16.0",
     "eslint-plugin-react-hooks": "^7.1.1",
     "happy-dom": "^20.7.0",
     "madge": "^8.0.0",
     "pngjs": "^7.0.0",
     "typescript": "^5.7.0",
-    "typescript-eslint": "^8.70.1",
+    "typescript-eslint": "^8.75.0",
     "vitest": "^3.0.0"
   },
   "dependencies": {
